@@ -1,0 +1,11 @@
+# モデル・キャッシュ（永続化のため追跡不要）
+content/
+cache/
+
+# OSによるファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker関連キャッシュ（念のため）
+**/.docker/
